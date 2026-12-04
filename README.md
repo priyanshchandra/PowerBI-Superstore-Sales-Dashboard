@@ -47,11 +47,11 @@ An interactive Power BI project designed to analyse Superstore sales, profitabil
 
 **Sales Dashboard**
 
-![Sales Dashboard](Dashboard.png)
+![Sales Dashboard](Snapshots/Dashboard.png)
 
 **Forecasting Dashboard**
 
-![Forecasting Dashboard](Forecasting.png)
+![Sales Forecasting](Snapshots/Forecasting.png)
 
 ## Project Files
 - Power BI Dashboard (.pbix)
